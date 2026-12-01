@@ -15,6 +15,7 @@ import "./index.css"
 import { Providers } from "./providers"
 import { routeTree } from "./routeTree.gen"
 // kelor:imports
+// kelor:imports:end
 
 client.setConfig({
   baseURL: import.meta.env.VITE_API_URL ?? "",
@@ -54,6 +55,7 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
           <RouterProvider router={router} />
           <Toaster richColors closeButton />
           {/* kelor:providers */}
+          {/* kelor:providers:end */}
         </Providers>
       </QueryClientProvider>
     </ThemeProvider>

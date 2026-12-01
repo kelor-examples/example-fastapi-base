@@ -9,6 +9,7 @@ from app.api.main import api_router
 from app.core.config import settings
 
 # kelor:imports
+# kelor:imports:end
 
 FRONTEND_DIR = Path(__file__).parent / "frontend"
 
@@ -36,4 +37,5 @@ app.add_middleware(
 
 app.include_router(api_router, prefix=settings.API_V1_STR)
 # kelor:routes
+# kelor:routes:end
 app.frontend("/", directory=FRONTEND_DIR)

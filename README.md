@@ -4,7 +4,7 @@ A Kelor Project Base for a full-stack app: the official [Full Stack FastAPI Temp
 
 ## Placeholders
 
-Blocks can add code at these standard placeholders:
+Blocks can add code at these standard placeholders. Each one has an end line right below it, with `:end` after its name (`// kelor:imports:end`): Kelor writes the Blocks' code between the two lines and keeps everything else in the file as it is.
 
 | File | Placeholder | For |
 | --- | --- | --- |
