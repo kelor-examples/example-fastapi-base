@@ -9,6 +9,7 @@ const providers: ComponentType<{ children: ReactNode }>[] = [
 
 export function Providers({ children }: { children: ReactNode }) {
   return providers.reduceRight(
+    // biome-ignore lint/correctness/useJsxKeyInIterable: each provider wraps the next one, so they are never siblings in a list
     (inner, Provider) => <Provider>{inner}</Provider>,
     children,
   )
