@@ -8,8 +8,10 @@ from starlette.middleware.cors import CORSMiddleware
 from app.api.main import api_router
 from app.core.config import settings
 
+# isort: off
 # kelor:imports
 # kelor:imports:end
+# isort: on
 
 FRONTEND_DIR = Path(__file__).parent / "frontend"
 

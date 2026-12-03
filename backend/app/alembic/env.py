@@ -21,6 +21,9 @@ fileConfig(config.config_file_name)
 
 from app.models import SQLModel  # noqa
 from app.core.config import settings # noqa
+# Blocks import their SQLModel tables here, so autogenerate sees them.
+# kelor:imports
+# kelor:imports:end
 
 target_metadata = SQLModel.metadata
 
