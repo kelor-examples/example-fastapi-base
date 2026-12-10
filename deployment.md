@@ -24,8 +24,6 @@ To enable emails, add these optional environment variables with values from your
 * `SMTP_USER`
 * `EMAILS_FROM_EMAIL`
 
-To enable Sentry, configure `SENTRY_DSN`.
-
 ### Secrets
 
 Add these required values and mark them as secrets:
