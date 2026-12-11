@@ -33,7 +33,6 @@ You can also configure these environment variables as needed:
 * `SMTP_HOST`: The SMTP server host from your email provider.
 * `SMTP_USER`: The SMTP server user.
 * `EMAILS_FROM_EMAIL`: The email account used to send emails.
-* `SENTRY_DSN`: The DSN for Sentry.
 
 ### Secrets
 
@@ -79,8 +78,6 @@ To enable emails, add these optional repository variables:
 * `SMTP_HOST`
 * `SMTP_USER`
 * `EMAILS_FROM_EMAIL`
-
-To enable Sentry, add the optional `SENTRY_DSN` repository variable.
 
 Add these repository secrets:
 
